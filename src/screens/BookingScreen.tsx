@@ -10,7 +10,7 @@ import {
   Platform,
   Alert,
 } from 'react-native';
-import { ARTISTS } from '../data/mehndiData';
+import  { ARTISTS } from '../data/mehndiData';
 
 interface BookingScreenProps {
   artistId: string;
